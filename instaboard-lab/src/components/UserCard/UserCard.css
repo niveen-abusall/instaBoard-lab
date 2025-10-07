@@ -1,0 +1,83 @@
+
+
+.user-card {
+  
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+background: var(--card-bg);
+  color: var(--text-color-main);
+  box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+.user-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    background-color: var(--hover-card-bg);
+
+  
+}
+
+.user-card img {
+  border-radius: 50%;
+  margin-bottom: 12px;
+} 
+
+
+.user-card h3 {
+  margin: 8px 0;
+  font-size: 1.3rem;
+  color: var(--text-color-main);
+  text-shadow: 1px 1px 2px var(--shadow-color);
+}
+
+.user-card h4 {
+  color: var(--accent-color);
+ text-shadow: 1px 1px 2px var(--shadow-color);
+}
+
+.user-card p {
+  margin: 4px 0;
+  font-size: 0.9rem;
+  color: var(--text-color-secondary);
+}
+
+button {
+
+  cursor: pointer;
+  text-align: center;
+  padding: 7px;
+  border-radius: 10px;
+  border: none;
+  background-color:#42167c98;
+  color: #fff;
+  box-shadow: 0 4px 6px var(--shadow-color);
+
+}
+
+button:hover {
+
+  transform: scale(1.05);
+  background-color: #562596de; 
+
+
+}
+
+h5 {
+  color: #ffffff;
+  background-color: #4e21884b;
+  border-radius: 4px;
+  text-shadow: 1px 1px 2px var(--shadow-color);
+}
+
+.Show-Email {
+ 
+  background-color: #1c6ea4be;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); /* x-offset, y-offset, blur, color */
+}
+
+.Show-Email:hover {
+ background-color: #1C6EA4;
+}

@@ -1,0 +1,57 @@
+/* === Light Theme (default) === */
+:root {
+  /* Backgrounds */
+  --body-bg-image: url(images/light-mode-bg.png); 
+  --card-bg: #ffffffc5;
+  --hover-card-bg: #ECF0F1;
+  --search-bg: #ffffffa8;
+  --button-bg: #42167c98;
+  --button-hover-bg: #2b588fe8;
+
+  /* Text */
+  --text-color-main: #1a1a1a;
+  --text-color-secondary: #666;
+  --title-color: #1C3F6B;
+  --accent-color: #1C6EA4;
+
+  /* Shadows */
+  --shadow-color: rgba(0, 0, 0, 0.3);
+}
+
+/* === Dark Theme === */
+.dark-theme {
+  --body-bg-image: url(images/dark-mode-bg.png); 
+  --card-bg: rgba(40, 40, 40, 0.623);
+  --hover-card-bg: rgba(46, 45, 45, 0.808);
+  --search-bg: rgba(70, 70, 70, 0.8);
+  --button-bg: #4a2c91;
+  --button-hover-bg: #2b588fe8;
+  --text-color-main: #f2f2f2;
+  --text-color-secondary: #ccc;
+  --title-color: #a9c6ff;
+  --accent-color: #e0e0e0;
+
+  --shadow-color: rgba(0, 0, 0, 0.7);
+}
+
+
+body {
+  background-image: var(--body-bg-image);
+  color: var(--text-color-main);
+ body {
+ transition: background 0.3s ease, color 0.3s ease, background-image 0.3s ease;
+}
+
+}
+
+/* Background layer for blur effect */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: var(--body-bg-image) center/cover no-repeat;
+  filter: blur(10px);
+  transform: scale(1.1); 
+  z-index: -1; /* keeps it behind your app */
+  transition: background 0.4s ease-in-out, filter 0.3s ease;
+}
