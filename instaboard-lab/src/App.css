@@ -1,59 +1,70 @@
-
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
 h1 {
   color: var(--title-color);
-  font-size: clamp(1.5rem, 5vw, 2.2rem);
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
   font-weight: 700;
   text-align: center;
-  text-shadow: 1px 1px 2px var(--shadow-color);
-  background-color: var(--search-bg);
-  padding: 15px 25px;
-  margin: 3rem auto;
-  border-radius: 12px;
-  max-width: 90%;
-  box-shadow: 0 4px 6px var(--shadow-color);
+  text-shadow: 2px 2px 4px var(--shadow-color);
+  background: var(--card-bg);
+  padding: 25px 35px;
+  margin: 2rem auto;
+  border-radius: 16px;
+  max-width: 95%;
+  box-shadow: 0 6px 16px var(--shadow-color);
+  backdrop-filter: blur(10px);
+  line-height: 1.4;
 }
 
-
-/* Search Bar */
-.search-container {
-  display: flex;
-  justify-content: center;
-  margin: 20px 0;
- 
+/* Smooth transitions for theme changes */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
 }
 
-.search-bar {
-  background-color: #ffffffa8;
-
-  width: 250px;
-  padding: 10px 14px;
-  margin: 20px;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  font-size: 1rem;
-  transition: all 0.2s ease;
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 12px;
 }
 
-.search-bar:focus {
-  border-color: #3498db;
-  outline: none;
-  box-shadow: 0 0 5px rgba(52, 152, 219, 0.4);
+::-webkit-scrollbar-track {
+  background: var(--search-bg);
+  border-radius: 10px;
 }
 
-/* No results message */
-.no-results {
-  text-align: center;
-  color: #888;
-  font-style: italic;
-  margin-top: 20px;
+::-webkit-scrollbar-thumb {
+  background: var(--accent-color);
+  border-radius: 10px;
 }
 
-.Logo {
-  padding: 20px;
-  margin: 20px;
+::-webkit-scrollbar-thumb:hover {
+  background: var(--title-color);
 }
 
-.t-button {
-padding-left: 1250px;
+/* Button base styles */
+button {
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+button:focus {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
+/* Input base styles */
+input {
+  font-family: inherit;
+}
+
+/* Responsive typography */
+@media (max-width: 768px) {
+  h1 {
+    padding: 20px 25px;
+    margin: 1.5rem auto;
+  }
 }

@@ -1,0 +1,25 @@
+
+
+.about-text {
+    margin: 35px;
+    padding: 22px;
+background-color: var(--search-bg);
+border-radius: 12px;
+color: var(--title-color);
+text-shadow: 1px 1px 2px var(--shadow-color);
+font-weight: bolder;
+
+}
+
+.about-image {
+    max-width: 45%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: var(--shadow-lg);
+    margin: 2rem 0 2rem auto;
+    display: block;
+    transition: transform 0.3s ease;
+    float: right;
+    margin-left: 2rem;
+}
+

@@ -4,4 +4,4 @@
 ###  8 hours in total.
 
 >## ❓Were there any parts of the lab you found challenging?
-###   I did the s button for dark/light mode, it was challenging.
+###   The teamDetails, to view the details of every single user.
