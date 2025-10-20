@@ -1,0 +1,156 @@
+.liked-users-container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.liked-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: var(--card-bg);
+  border-radius: 16px;
+  box-shadow: 0 4px 12px var(--shadow-color);
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.liked-header h1 {
+  margin: 0;
+  padding: 0;
+  flex: 1;
+  min-width: 200px;
+}
+
+.back-link {
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #1C3F6B 0%, #1C6EA4 100%);
+  color: white;
+  text-decoration: none;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 4px 12px rgba(28, 63, 107, 0.4);
+  white-space: nowrap;
+}
+
+.back-link:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(28, 110, 164, 0.5);
+  background: linear-gradient(135deg, #1C6EA4 0%, #1C3F6B 100%);
+}
+
+.back-link:active {
+  transform: translateY(-1px);
+}
+
+/* Empty State Styles */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  text-align: center;
+}
+
+.empty-state h1 {
+  margin-bottom: 40px;
+}
+
+.empty-message {
+  background: var(--card-bg);
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px var(--shadow-color);
+  margin-bottom: 30px;
+  max-width: 500px;
+}
+
+.empty-icon {
+  font-size: 5rem;
+  margin-bottom: 20px;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.8;
+  }
+}
+
+.empty-text {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--text-color-main);
+  margin-bottom: 10px;
+}
+
+.empty-subtext {
+  font-size: 1rem;
+  color: var(--text-color-secondary);
+  margin-top: 10px;
+}
+
+/* Unlike Button Enhancement */
+.unlike-button {
+  background: linear-gradient(135deg, #f44336 0%, #d32f2f 100%);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 4px 8px rgba(244, 67, 54, 0.3);
+  margin-top: 10px;
+}
+
+.unlike-button:hover {
+  background: linear-gradient(135deg, #d32f2f 0%, #b71c1c 100%);
+  transform: scale(1.08);
+  box-shadow: 0 6px 12px rgba(211, 47, 47, 0.4);
+}
+
+.unlike-button:active {
+  transform: scale(1.02);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .liked-header {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .liked-header h1 {
+    width: 100%;
+  }
+  
+  .back-link {
+    width: 100%;
+    text-align: center;
+  }
+  
+  .empty-message {
+    padding: 30px 20px;
+    margin: 20px;
+  }
+  
+  .empty-icon {
+    font-size: 4rem;
+  }
+  
+  .empty-text {
+    font-size: 1.1rem;
+  }
+}

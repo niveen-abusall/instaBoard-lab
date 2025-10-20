@@ -1,83 +1,173 @@
 
 
 .user-card {
-  
-  border-radius: 12px;
-  padding: 16px;
+  border-radius: 16px;
+  padding: 24px;
   text-align: center;
-  
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-background: var(--card-bg);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background: var(--card-bg);
   color: var(--text-color-main);
-  box-shadow: 0 4px 12px var(--shadow-color);
+  box-shadow: var(--shadow-md);
+  cursor: pointer;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid rgba(0, 0, 0, 0.05);
 }
 
 .user-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-    background-color: var(--hover-card-bg);
-
-  
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+  background-color: var(--hover-card-bg);
 }
 
 .user-card img {
   border-radius: 50%;
-  margin-bottom: 12px;
+  margin: 0 auto 15px;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border: 3px solid var(--accent-color);
+  transition: transform 0.3s ease;
 } 
 
+.user-card:hover img {
+  transform: scale(1.1);
+}
 
 .user-card h3 {
-  margin: 8px 0;
+  margin: 12px 0 8px;
   font-size: 1.3rem;
   color: var(--text-color-main);
   text-shadow: 1px 1px 2px var(--shadow-color);
+  font-weight: 600;
 }
 
 .user-card h4 {
   color: var(--accent-color);
- text-shadow: 1px 1px 2px var(--shadow-color);
+  text-shadow: 1px 1px 2px var(--shadow-color);
+  margin: 12px 0 6px;
+  font-size: 1rem;
+  font-weight: 500;
 }
 
 .user-card p {
-  margin: 4px 0;
-  font-size: 0.9rem;
+  margin: 6px 0;
+  font-size: 0.95rem;
   color: var(--text-color-secondary);
+  line-height: 1.4;
 }
 
-button {
+.email-display {
+  background: rgba(28, 110, 164, 0.1);
+  padding: 8px;
+  border-radius: 8px;
+  margin-top: 8px;
+  word-break: break-all;
+  font-size: 0.85rem;
+}
 
+.user-card hr {
+  border: none;
+  border-top: 1px solid var(--accent-color);
+  margin: 15px 0;
+  opacity: 0.3;
+}
+
+.Show-Email {
+  cursor: pointer;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  background-color: var(--primary-600);
+  color: white;
+  font-weight: 500;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  margin-top: 12px;
+  font-size: 0.95rem;
+  box-shadow: var(--shadow-sm);
+  letter-spacing: 0.3px;
+}
+
+.Show-Email:hover {
+  background-color: var(--primary-700);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.like-button {
   cursor: pointer;
   text-align: center;
-  padding: 7px;
-  border-radius: 10px;
+  padding: 10px 20px;
+  border-radius: 25px;
   border: none;
-  background-color:#42167c98;
-  color: #fff;
-  box-shadow: 0 4px 6px var(--shadow-color);
-
+  background-color: #ff4081;
+  color: white;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+  font-size: 1rem;
+  box-shadow: 0 4px 8px rgba(255, 64, 129, 0.3);
 }
 
-button:hover {
+.like-button:hover {
+  transform: scale(1.08);
+  background-color: #e91e63;
+  box-shadow: 0 6px 12px rgba(233, 30, 99, 0.4);
+}
 
+.like-button.liked {
+  background-color: #e91e63;
+  animation: pulse 0.5s ease;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.unlike-button {
+  background-color: #f44336;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.unlike-button:hover {
+  background-color: #d32f2f;
   transform: scale(1.05);
-  background-color: #562596de; 
-
-
 }
 
 h5 {
   color: #ffffff;
   background-color: #4e21884b;
-  border-radius: 4px;
+  border-radius: 8px;
   text-shadow: 1px 1px 2px var(--shadow-color);
+  padding: 8px;
+  margin: 10px 0;
 }
 
-.Show-Email {
- 
-  background-color: #1c6ea4be;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); /* x-offset, y-offset, blur, color */
-}
-
-.Show-Email:hover {
- background-color: #1C6EA4;
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .user-card {
+    padding: 15px;
+  }
+  
+  .user-card h3 {
+    font-size: 1.1rem;
+  }
+  
+  .user-card img {
+    width: 80px;
+    height: 80px;
+  }
 }

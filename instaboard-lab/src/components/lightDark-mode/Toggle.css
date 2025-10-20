@@ -65,14 +65,19 @@ input:checked + .slider:before {
   display: flex;
   justify-content: flex-end;
   padding: 20px;
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 1000;
 }
 
 /* The switch container */
 .switch {
   position: relative;
   display: inline-block;
-  width: 60px;
-  height: 30px;
+  width: 64px;
+  height: 32px;
+  padding: 2px;
 }
 
 /* Hide default checkbox */
@@ -86,24 +91,30 @@ input:checked + .slider:before {
 .slider {
   position: absolute;
   inset: 0;
-  background-color: #ccc;
-  border-radius: 30px;
-  transition: background 0.4s;
+  background: linear-gradient(to right, #ffd700, #f6b93b);
+  border-radius: 32px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   cursor: pointer;
   overflow: hidden;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
 /* Add the circular slider knob */
 .slider::before {
-  content: "";
+  content: "🌞";
   position: absolute;
-  height: 24px;
-  width: 24px;
-  left: 3px;
-  bottom: 3px;
-  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  width: 28px;
+  left: 2px;
+  bottom: 2px;
+  background-color: #ffffff;
   border-radius: 50%;
-  transition: transform 0.4s ease;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  font-size: 16px;
 }
 
 /* Sun and moon icons inside the slider */
@@ -127,18 +138,22 @@ input:checked + .slider:before {
 
 /* When checked (dark mode) */
 input:checked + .slider {
-  background-color: #4a2c91;
+  background: linear-gradient(to right, #2c3e50, #3498db);
 }
 
 input:checked + .slider::before {
-  transform: translateX(30px);
+  content: "🌙";
+  transform: translateX(32px);
+  background-color: #1a1a2e;
+  color: #fff;
 }
 
-/* Animate icon swap */
-input:checked + .slider .sun {
-  opacity: 0;
+/* Hover effects */
+.slider:hover::before {
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
 }
 
-input:checked + .slider .moon {
-  opacity: 1;
+/* Focus styles for accessibility */
+input:focus + .slider {
+  box-shadow: 0 0 0 2px var(--primary-200);
 }
